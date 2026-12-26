@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand: ui-ux-pro-max #55 Home Services + #31 Hyperlocal Services -->
+    <color name="primary">#1E40AF</color>
+    <color name="primary_dark">#1E3A8A</color>
+    <color name="primary_light">#3B82F6</color>
+    <color name="primary_container">#EFF6FF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#059669</color>
+    <color name="secondary_dark">#047857</color>
+    <color name="secondary_container">#ECFDF5</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Urgent Action Orange Accent (#55 & #31) -->
+    <color name="accent">#EA580C</color>
+    <color name="accent_bg">#FFF7ED</color>
+    <color name="accent_fg">#9A3412</color>
+
+    <!-- Provider Gradient Stops -->
+    <color name="provider_start">#0F172A</color>
+    <color name="provider_mid">#0F766E</color>
+    <color name="provider_end">#047857</color>
+
+    <!-- Neutrals (airy Slate scale) -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="outline_subtle">#E2E8F0</color>
+    <color name="outline_strong">#CBD5E1</color>
+    <color name="on_surface">#0F172A</color>
+    <color name="on_surface_variant">#475569</color>
+    <color name="on_surface_muted">#64748B</color>
+
+    <!-- Semantic Status Colors (WCAG AA compliant pairs) -->
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_pending_fg">#92400E</color>
+    <color name="status_accepted_bg">#DBEAFE</color>
+    <color name="status_accepted_fg">#1E40AF</color>
+    <color name="status_progress_bg">#E0E7FF</color>
+    <color name="status_progress_fg">#3730A3</color>
+    <color name="status_completed_bg">#D1FAE5</color>
+    <color name="status_completed_fg">#065F46</color>
+    <color name="status_cancelled_bg">#FEE2E2</color>
+    <color name="status_cancelled_fg">#991B1B</color>
+
+    <color name="indigo">#4338CA</color>
+    <color name="indigo_bg">#EEF2FF</color>
+    <color name="amber">#F59E0B</color>
+    <color name="amber_bg">#FFFBEB</color>
+    <color name="error">#DC2626</color>
+    <color name="error_bg">#FEF2F2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="hero_subtitle">#DBEAFE</color>
+    <color name="provider_subtitle">#CCFBF1</color>
+</resources>

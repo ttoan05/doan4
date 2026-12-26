@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">HomeService</string>
+    <string name="welcome_title">HomeService</string>
+    <string name="welcome_subtitle">Ứng dụng đặt dịch vụ tại nhà</string>
+    <string name="stage3_ready">Đang kiểm tra phiên đăng nhập...</string>
+
+    <string name="login_subtitle">Đăng nhập để tiếp tục sử dụng dịch vụ</string>
+    <string name="register_title">Tạo tài khoản</string>
+    <string name="register_subtitle">Chọn vai trò Khách hàng hoặc Thợ cung cấp dịch vụ</string>
+    <string name="forgot_title">Quên mật khẩu</string>
+    <string name="forgot_subtitle">Nhập email đã đăng ký, chúng tôi sẽ gửi liên kết đặt lại mật khẩu.</string>
+
+    <string name="label_choose_role">Bạn đăng ký với vai trò:</string>
+    <string name="role_customer">Khách hàng</string>
+    <string name="role_provider">Thợ / Provider</string>
+    <string name="provider_pending_hint">Lưu ý: Tài khoản Thợ/Provider sẽ ở trạng thái chờ Admin kiểm duyệt trước khi nhận việc.</string>
+
+    <string name="hint_full_name">Họ và tên</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone">Số điện thoại</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="hint_confirm_password">Xác nhận mật khẩu</string>
+
+    <string name="action_login">Đăng nhập</string>
+    <string name="action_register">Đăng ký</string>
+    <string name="action_forgot_password">Quên mật khẩu?</string>
+    <string name="action_remember_me">Nhớ tài khoản</string>
+    <string name="action_send_reset">Gửi email đặt lại</string>
+    <string name="action_refresh_status">Kiểm tra lại trạng thái</string>
+    <string name="action_logout">Đăng xuất</string>
+
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="back_to_login">Quay lại đăng nhập</string>
+
+    <!-- Customer -->
+    <string name="tab_home">Trang chủ</string>
+    <string name="tab_services">Dịch vụ</string>
+    <string name="tab_bookings">Đơn đặt</string>
+    <string name="tab_profile">Tài khoản</string>
+    <string name="badge_featured">Nổi bật</string>
+    <string name="title_notifications">Thông báo</string>
+
+    <!-- Admin -->
+    <string name="admin_tab_dashboard">Tổng quan</string>
+    <string name="admin_tab_providers">Duyệt thợ</string>
+    <string name="admin_tab_users">Người dùng</string>
+    <string name="admin_tab_bookings">Đơn đặt</string>
+    <string name="admin_tab_manage">Quản lý</string>
+    <string name="admin_role_badge">QUẢN TRỊ VIÊN</string>
+
+    <!-- Provider -->
+    <string name="provider_tab_home">Tổng quan</string>
+    <string name="provider_tab_jobs">Nhận việc</string>
+    <string name="provider_tab_my_bookings">Lịch việc</string>
+    <string name="provider_tab_profile">Hồ sơ</string>
+    <string name="provider_role_badge">THỢ XÁC MINH</string>
+    <string name="provider_online">Sẵn sàng nhận việc</string>
+    <string name="provider_offline">Đang tạm nghỉ</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/provider_nav_home"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/provider_tab_home" />
+    <item
+        android:id="@+id/provider_nav_jobs"
+        android:icon="@drawable/ic_work"
+        android:title="@string/provider_tab_jobs" />
+    <item
+        android:id="@+id/provider_nav_my_bookings"
+        android:icon="@drawable/ic_bookings"
+        android:title="@string/provider_tab_my_bookings" />
+    <item
+        android:id="@+id/provider_nav_profile"
+        android:icon="@drawable/ic_profile"
+        android:title="@string/provider_tab_profile" />
+</menu>

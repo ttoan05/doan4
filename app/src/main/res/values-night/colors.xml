@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode: ui-ux-pro-max #24 Smart Home/IoT Slate Scale -->
+    <color name="primary">#60A5FA</color>
+    <color name="primary_dark">#93C5FD</color>
+    <color name="primary_light">#3B82F6</color>
+    <color name="primary_container">#1E3A5F</color>
+    <color name="on_primary">#0F172A</color>
+    <color name="secondary">#34D399</color>
+    <color name="secondary_dark">#047857</color>
+    <color name="secondary_container">#064E3B</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Urgent Action Orange Accent -->
+    <color name="accent">#FB923C</color>
+    <color name="accent_bg">#431407</color>
+    <color name="accent_fg">#FDBA74</color>
+
+    <!-- Provider Gradient Stops -->
+    <color name="provider_start">#020617</color>
+    <color name="provider_mid">#115E59</color>
+    <color name="provider_end">#047857</color>
+
+    <!-- Dark Neutrals -->
+    <color name="background">#0F172A</color>
+    <color name="surface">#1B2336</color>
+    <color name="surface_variant">#272F42</color>
+    <color name="outline_subtle">#334155</color>
+    <color name="outline_strong">#475569</color>
+    <color name="on_surface">#F8FAFC</color>
+    <color name="on_surface_variant">#CBD5E1</color>
+    <color name="on_surface_muted">#94A3B8</color>
+
+    <!-- Semantic Status Colors (Dark Mode AA pairs) -->
+    <color name="status_pending_bg">#451A03</color>
+    <color name="status_pending_fg">#FCD34D</color>
+    <color name="status_accepted_bg">#172554</color>
+    <color name="status_accepted_fg">#93C5FD</color>
+    <color name="status_progress_bg">#1E1B4B</color>
+    <color name="status_progress_fg">#A5B4FC</color>
+    <color name="status_completed_bg">#064E3B</color>
+    <color name="status_completed_fg">#6EE7B7</color>
+    <color name="status_cancelled_bg">#450A0A</color>
+    <color name="status_cancelled_fg">#FCA5A5</color>
+
+    <color name="indigo">#A5B4FC</color>
+    <color name="indigo_bg">#1E1B4B</color>
+    <color name="amber">#FBBF24</color>
+    <color name="amber_bg">#451A03</color>
+    <color name="error">#F87171</color>
+    <color name="error_bg">#450A0A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="hero_subtitle">#DBEAFE</color>
+    <color name="provider_subtitle">#CCFBF1</color>
+</resources>

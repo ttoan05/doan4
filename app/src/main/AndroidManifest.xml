@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HomeService">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth -->
+        <activity android:name=".ui.auth.LoginActivity" android:exported="false" />
+        <activity android:name=".ui.auth.RegisterActivity" android:exported="false" />
+        <activity android:name=".ui.auth.ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".ui.auth.AccountStatusActivity" android:exported="false" />
+
+        <!-- Customer -->
+        <activity android:name=".ui.customer.CustomerMainActivity" android:exported="false" />
+        <activity android:name=".ui.customer.ServiceDetailActivity" android:exported="false" />
+        <activity android:name=".ui.customer.ProviderPublicProfileActivity" android:exported="false" />
+        <activity android:name=".ui.customer.AddressesActivity" android:exported="false" />
+        <activity android:name=".ui.customer.CreateBookingActivity" android:exported="false" />
+        <activity android:name=".ui.customer.BookingDetailActivity" android:exported="false" />
+        <activity android:name=".ui.customer.FavoritesActivity" android:exported="false" />
+        <activity android:name=".ui.customer.VouchersActivity" android:exported="false" />
+
+        <!-- Provider -->
+        <activity android:name=".ui.provider.ProviderMainActivity" android:exported="false" />
+        <activity android:name=".ui.provider.ProviderBookingDetailActivity" android:exported="false" />
+        <activity android:name=".ui.provider.ProviderReviewsActivity" android:exported="false" />
+
+        <!-- Admin -->
+        <activity android:name=".ui.admin.AdminMainActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminCatalogActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminPromotionsActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminSupportActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminReviewsActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminLogsActivity" android:exported="false" />
+
+        <!-- Common -->
+        <activity android:name=".ui.common.ConversationsActivity" android:exported="false" />
+        <activity android:name=".ui.common.ChatActivity" android:exported="false" />
+        <activity android:name=".ui.common.NotificationsActivity" android:exported="false" />
+
+    </application>
+
+</manifest>
